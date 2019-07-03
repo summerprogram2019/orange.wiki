@@ -10,9 +10,13 @@
 * [Next Iteration Planning](#Next-Iteration-Planning)
 
 ## Iteration Goals[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Iteration-1#iteration-goals)]
-
+ 
+The goal of the first design iteration was to create and document the creation of a prototype focus group system. This website system would compose of a website for our team named TECHPOT. This website will be composed of these programming languages which is included HTML/Css/Css3/python/Javascript, and it can apply to various PC and mobile clients. Our website is called Orange, and our website slogan is 'The road to nutrition and health'. The website aims to provide users with good health advice and help them develop a good health eating habit. A summary of the iteration goals is provided below: 
+**### To document our design process including:**
+![](C:\Users\Administrator\Desktop\team-photo.png)
+The roles of each of our team members;
 ## Team Roles[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#2-team-roles)]
-
+   
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
 #### Total Estimation[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#32-total-estimation)]
