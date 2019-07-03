@@ -17,8 +17,6 @@
 
  **To document our design process including:**
 
-To document our design process including:
-
 The roles of each of our team members;
 
 To identify customer needs and forecast  industry trends
