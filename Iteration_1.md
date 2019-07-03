@@ -15,12 +15,19 @@
 
 
 
-** To document our design process including:**
+ **To document our design process including:**
+
+To document our design process including:
 
 The roles of each of our team members;
 
-Our initial project requirements, including the scope of the project use cases, user stories and functional and non-
-functional requirements; and An overview of our design, including system flow charts and paper prototypes.
+To identify customer needs and forecast  industry trends
+
+Our initial project requirements, including the scope of the project use cases, user stories and functional and non-functional requirements;
+
+an overview of our design, including system flow charts and paper prototypes.
+
+
 ## Team Roles[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#2-team-roles)]
    
 ## Task Management
