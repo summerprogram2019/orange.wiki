@@ -40,6 +40,12 @@ Relevant docs. diagrams
 
 ## Retrospective[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#5-retrospective)]
 
+By the Tuesday of the second week(19/07/02), the team named TECHTOP have basically completed the software requirements and development implementation goals and division of labor. Both positive and critical reflections on the progress were made and from this, a list of recommended actions to take for the next management cycle was produced.
+
+|  Retrospective  |  Keep  |  Try  |  Problem  |  
+| -- | -- | -- | -- |
+|     |  1.mutual respect 2.delegation  3.constant discussion  4.equal say on team decisions  5.allocating people based on strengths  | 1.talk more,clear more  2.more sleeping  3.ensure everyone is regularly cheering GITHub  4.plan the time  5.upload all pics on wechat quickly  6.make an organisation board    |  10  |
+
 ### Process, Methods & Tools
 
 ## Next Iteration Planning[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#6-next-iteration-planning)]
