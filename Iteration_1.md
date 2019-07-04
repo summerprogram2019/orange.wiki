@@ -43,7 +43,7 @@ an overview of our design, including system flow charts and paper prototypes.
 
 | Date | Issue |  
 | -- | -- |
-| 02/07/2019 | The language barrier between the DNUI students and the foreign students makes organization and team communication more difficult. <br> Organising tasks so that all team members can be actively engaging in the project is difficult to achieve.| 
+| 02/07/2019 | The language barrier between the DNUI students and the foreign students makes organization and team communication more difficult. <br> <br> Organising tasks so that all team members can be actively engaging in the project is difficult to achieve.| 
 | 05/07/2019 | -- | 
 | 12/07/2019 | -- | 
 
