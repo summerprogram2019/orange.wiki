@@ -43,8 +43,7 @@ an overview of our design, including system flow charts and paper prototypes.
 
 | Date | Issue |  
 | -- | -- |
-| 02/07/2019 | The language barrier between the DNUI students and the foreign students makes organization and team communication more difficult. Organising tasks so that all team members can be actively engaging in the project is difficult to achieve.
- | 
+| 02/07/2019 | The language barrier between the DNUI students and the foreign students makes organization and team communication more difficult. Organising tasks so that all team members can be actively engaging in the project is difficult to achieve.| 
 | 05/07/2019 | -- | 
 | 12/07/2019 | -- | 
 
@@ -78,8 +77,7 @@ Relevant docs. diagrams
 -Gareth: Began setting up Django 
 -Neil & Mathew: Started creating an E-R diagram for the database design 
 -Hayah & Wesley: Began creating a Wire-Frame Design for the website interface
--Nancy: Began documenting Iteration_1
- | 
+-Nancy: Began documenting Iteration_1| 
 | -- | -- |  
 | -- | -- | 
 | -- | -- |  
