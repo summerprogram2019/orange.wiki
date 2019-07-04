@@ -73,13 +73,9 @@ Relevant docs. diagrams
 
 | Date | Notes | 
 | -- | -- | 
-| 02/07/2019 | -Mathew: Finished setting up Github. 
--Gareth: Began setting up Django 
--Neil & Mathew: Started creating an E-R diagram for the database design 
--Hayah & Wesley: Began creating a Wire-Frame Design for the website interface
--Nancy: Began documenting Iteration_1| 
-| -- | -- |  
-| -- | -- | 
+| 02/07/2019 | -Mathew: Finished setting up Github.<br> -Gareth: Began setting up Django-Neil & Mathew: Started creating an E-R diagram for the database design<br>-Hayah & Wesley: Began creating a Wire-Frame Design for the website interface<br>-Nancy: Began documenting Iteration_1| 
+| 03/07/2019 | -Neil & Mathew: Completed the E-R diagram for the database <br> -Gareth: Finished setting up Django <br> -Gareth & Mathew: Started creating a Relational Mapping for the database <br> -Hayah & Wesley: Continued creating Wire-Frame Design <br> -Nancy & Hayah: Continued Iteration_1 |  
+| 04/07/2019 | -Hayah & Wesley: Completed the Wire-Frame Design for the website <br> -Gareth & Mathew: Completed the Relational Mapping for the database <br> -Gareth: Decided on an API for the Nutritional Information <br> -Nancy, Hayah & Wesley: Completed the initial documentation for Iteration_1 <br> -Gareth: Continuing implementation of the API for Nutritional Information <br> -Mathew: Continuing the design of the digital user interface <br> -Nancy, Hayah & Wesley: Documenting the soft design specification <br> -Nancy & Mathew: Deciding on frontend UI framework <br> -Neil & Gareth: Implementing the database on Django | 
 | -- | -- |  
 | -- | -- |  
 | -- | -- |  
