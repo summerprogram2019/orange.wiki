@@ -92,7 +92,7 @@ By the Tuesday of the second week(19/07/02), the team named TECHTOP have basical
 
 |  Date  |  Keep  |  Try  |  Problem  |  
 | -- | -- | -- | -- |
-|  19/07/02  |  1.mutual respect 2.delegation  3.constant discussion  4.equal say on team decisions  5.allocating people based on strengths  | 1.talk more,clear more  2.more sleeping  3.ensure everyone is regularly cheering GITHub  4.plan the time  5.upload all pics on wechat quickly  6.make an organisation board    |  1.Language Barrier  2.tirdness  3.no time structure  4. not doing things in parallel |
+|  19/07/02  |  1. Mutual respect 2. Delegation  3. Constant discussion  4. Equal say on team decisions  5. Allocating people based on strengths  | 1. Talk more, clear more  2. More sleeping  3. Ensure everyone is regularly cheering GITHub  4. Plan the time  5. Upload all pics on wechat quickly  6. Make an organisation board    |  1. Language Barrier  2. Tirdness  3. No time structure  4. Not doing things in parallel |
 
 ### Process, Methods & Tools
 
