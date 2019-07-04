@@ -17,17 +17,19 @@
 
  **To document our design process including:**
 
+## Team Roles[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#2-team-roles)]
+
 The roles of each of our team members;
 
 
 |  Name|  Role  |  Description  |  
 | -- | -- | -- | 
-| Wesley| Chief Executive Officer, Frontend, Machine Learning | Coordinate and organise tasks for each team member and improve communication between each subteam. Program the frontend user interface for the website and assist in the implementation of the machine learning scan functionality.  | 
-| Mathew | -- | Migrated the wireframe design to a detailed user interface mockup using Photoshop. Designed the database with Gareth, using relational database principles such as entity-relationship modelling and relational mapping. Ensured a consistent design language was used across the board in the product.  | 
-| Gareth  | -- | In charge of architecture choices for the backend, implementing API’s and other technologies.  | 
-| Neil   | -- | Develop a database for storing site information, including user details and food details. Track all tasks and ensure that they are completed to a high standard.  | 
-| Hayah | -- | -- | 
-| Nancy | -- | Using programming language technology, complete the website page, giving users the most intuitive feeling. Keep track of the team’s progress daily, and update the technical documentation on GitHub.  | 
+| Wesley| Chief Executive Officer; Frontend, Machine Learning | Coordinate and organise tasks for each team member and improve communication between each subteam. Program the frontend user interface for the website and assist in the implementation of the machine learning scan functionality.  | 
+| Mathew | Lead User Experience Designer; Database, Graphics and UX | Migrated the wireframe design to a detailed user interface mockup using Photoshop. Designed the database with Gareth, using relational database principles such as entity-relationship modelling and relational mapping. Ensured a consistent design language was used across the board in the product.  | 
+| Gareth  | Lead Programmer; Machine Learning, Backend | In charge of architecture choices for the backend, implementing API’s and other technologies.  | 
+| Neil   | Lead Database Engineer; Database, Backend | Develop a database for storing site information, including user details and food details. Track all tasks and ensure that they are completed to a high standard.  | 
+| Hayah | Lead Business Manager; Graphics and UX, Documentation and Project Management  | -- | 
+| Nancy | Lead Frontend Developer; Frontend, Documentation and Project Management  | Using programming language technology, complete the website page, giving users the most intuitive feeling. Keep track of the team’s progress daily, and update the technical documentation on GitHub.  | 
 
 To identify customer needs and forecast  industry trends
 
@@ -35,18 +37,53 @@ Our initial project requirements, including the scope of the project use cases, 
 
 an overview of our design, including system flow charts and paper prototypes.
 
-
-## Team Roles[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#2-team-roles)]
    
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
+
+| Date | Issue |  
+| 02/07/2019 | The language barrier between the DNUI students and the foreign students makes organization and team communication more difficult. 
+
+Organising tasks so that all team members can be actively engaging in the project is difficult to achieve.
+ | 
+| 05/07/2019 | -- | 
+| 12/07/2019 | -- | 
+
 #### Total Estimation[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#32-total-estimation)]
+
+It is estimated that all the tasks for Iteration_1 of the Orange website will be completed by 12/07/2019. The table below lists the individual tasks, their estimated hours for completion and their actual time for completion.
+
+| Task | Estimated Hours | Actual Hours | 
+| Set up Github | 0.5 | 0.5 | 
+| Create E-R Diagram for database design  | 1 | 1 | 
+| Set up Django  | 1 | 1.5 | 
+| Create a Relationship Mapping for the Database Design  | 1 | 0.5 | 
+| Decide on an API for Nutritional Information  | 2 | 0.5 | 
+| Create a Wire-Frame Design for the website interface  | 3 | 2.5 | 
+| Begin initial documentation of Iteration_1 | 1 | 2 | 
+| -- | -- | -- | 
+| -- | -- | -- | 
+| -- | -- | -- | 
+
 #### Screen shots
 
 ## Documentation
 Relevant docs. diagrams
 
 ## Meeting Summaries[[ex1](https://github.com/SummerProgram2018/RevYou/wiki/Iteration_1#meeting-summaries)][[ex2](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#4-meeting-summaries)]
+
+| Date | Notes | 
+| 02/07/2019 | -Mathew: Finished setting up Github. 
+-Gareth: Began setting up Django 
+-Neil & Mathew: Started creating an E-R diagram for the database design 
+-Hayah & Wesley: Began creating a Wire-Frame Design for the website interface
+-Nancy: Began documenting Iteration_1
+ | 
+| -- | -- |  
+| -- | -- | 
+| -- | -- |  
+| -- | -- |  
+| -- | -- |  
 
 ## Retrospective[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#5-retrospective)]
 
