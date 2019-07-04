@@ -19,6 +19,16 @@
 
 The roles of each of our team members;
 
+
+|  Name|  Role  |  Description  |  
+| -- | -- | -- | 
+| Wesley| Chief Executive Officer, Frontend, Machine Learning | Coordinate and organise tasks for each team member and improve communication between each subteam. Program the frontend user interface for the website and assist in the implementation of the machine learning scan functionality.  | 
+| Mathew | -- | Migrated the wireframe design to a detailed user interface mockup using Photoshop. Designed the database with Gareth, using relational database principles such as entity-relationship modelling and relational mapping. Ensured a consistent design language was used across the board in the product.  | 
+| Gareth  | -- | In charge of architecture choices for the backend, implementing API’s and other technologies.  | 
+| Neil   | -- | Develop a database for storing site information, including user details and food details. Track all tasks and ensure that they are completed to a high standard.  | 
+| Hayah | -- | -- | 
+| Nancy | -- | Using programming language technology, complete the website page, giving users the most intuitive feeling. Keep track of the team’s progress daily, and update the technical documentation on GitHub.  | 
+
 To identify customer needs and forecast  industry trends
 
 Our initial project requirements, including the scope of the project use cases, user stories and functional and non-functional requirements;
