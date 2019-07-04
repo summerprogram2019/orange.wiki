@@ -42,6 +42,7 @@ an overview of our design, including system flow charts and paper prototypes.
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
 
 | Date | Issue |  
+| -- | -- |
 | 02/07/2019 | The language barrier between the DNUI students and the foreign students makes organization and team communication more difficult. 
 
 Organising tasks so that all team members can be actively engaging in the project is difficult to achieve.
@@ -54,6 +55,7 @@ Organising tasks so that all team members can be actively engaging in the projec
 It is estimated that all the tasks for Iteration_1 of the Orange website will be completed by 12/07/2019. The table below lists the individual tasks, their estimated hours for completion and their actual time for completion.
 
 | Task | Estimated Hours | Actual Hours | 
+| -- | -- | -- | 
 | Set up Github | 0.5 | 0.5 | 
 | Create E-R Diagram for database design  | 1 | 1 | 
 | Set up Django  | 1 | 1.5 | 
