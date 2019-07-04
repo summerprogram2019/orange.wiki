@@ -43,7 +43,7 @@ an overview of our design, including system flow charts and paper prototypes.
 
 | Date | Issue |  
 | -- | -- |
-| 02/07/2019 | The language barrier between the DNUI students and the foreign students makes organization and team communication more difficult. Organising tasks so that all team members can be actively engaging in the project is difficult to achieve.| 
+| 02/07/2019 | The language barrier between the DNUI students and the foreign students makes organization and team communication more difficult. <br> Organising tasks so that all team members can be actively engaging in the project is difficult to achieve.| 
 | 05/07/2019 | -- | 
 | 12/07/2019 | -- | 
 
@@ -86,7 +86,7 @@ By the Tuesday of the second week(19/07/02), the team named TECHTOP have basical
 
 |  Date  |  Keep  |  Try  |  Problem  |  
 | -- | -- | -- | -- |
-|  19/07/02  |  1. Mutual respect 2. Delegation  3. Constant discussion  4. Equal say on team decisions  5. Allocating people based on strengths  | 1. Talk more, clear more  2. More sleeping  3. Ensure everyone is regularly cheering GITHub  4. Plan the time  5. Upload all pics on wechat quickly  6. Make an organisation board    |  1. Language Barrier  2. Tirdness  3. No time structure  4. Not doing things in parallel |
+|  19/07/02  |  1. Mutual respect <br> 2. Delegation  <br> 3. Constant discussion  <br> 4. Equal say on team decisions  <br> 5. Allocating people based on strengths  | 1. Talk more, clear more  <br> 2. Ensure everyone is regularly checking GITHub.  <br> 4. Plan the time  <br> 5. Upload all pictures on WeChat quickly  <br> 6. Make an organisation board    |  1. Language Barrier  <br> 2. Lack of time structure  <br> 4. Not doing things in parallel |
 
 ### Process, Methods & Tools
 
