@@ -43,9 +43,7 @@ an overview of our design, including system flow charts and paper prototypes.
 
 | Date | Issue |  
 | -- | -- |
-| 02/07/2019 | The language barrier between the DNUI students and the foreign students makes organization and team communication more difficult. 
-
-Organising tasks so that all team members can be actively engaging in the project is difficult to achieve.
+| 02/07/2019 | The language barrier between the DNUI students and the foreign students makes organization and team communication more difficult. Organising tasks so that all team members can be actively engaging in the project is difficult to achieve.
  | 
 | 05/07/2019 | -- | 
 | 12/07/2019 | -- | 
@@ -75,6 +73,7 @@ Relevant docs. diagrams
 ## Meeting Summaries[[ex1](https://github.com/SummerProgram2018/RevYou/wiki/Iteration_1#meeting-summaries)][[ex2](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#4-meeting-summaries)]
 
 | Date | Notes | 
+| -- | -- | 
 | 02/07/2019 | -Mathew: Finished setting up Github. 
 -Gareth: Began setting up Django 
 -Neil & Mathew: Started creating an E-R diagram for the database design 
