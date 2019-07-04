@@ -86,7 +86,7 @@ By the Tuesday of the second week(19/07/02), the team named TECHTOP have basical
 
 |  Date  |  Problem |  Keep |  Try |  
 | -- | -- | -- | -- |
-|  19/07/02  ||  1. Language Barrier  <br> 2. Lack of time structure  <br> 4. Not doing things in parallel |  1. Mutual respect <br> 2. Delegation  <br> 3. Constant discussion  <br> 4. Equal say on team decisions  <br> 5. Allocating people based on strengths  | 1. Talk more, clear more  <br> 2. Ensure everyone is regularly checking GITHub.  <br> 4. Plan the time  <br> 5. Upload all pictures on WeChat quickly  <br> 6. Make an organisation board    
+|  19/07/02  | 1. Language Barrier  <br> 2. Lack of time structure  <br> 4. Not doing things in parallel |  1. Mutual respect <br> 2. Delegation  <br> 3. Constant discussion  <br> 4. Equal say on team decisions  <br> 5. Allocating people based on strengths  | 1. Talk more, clear more  <br> 2. Ensure everyone is regularly checking GITHub.  <br> 4. Plan the time  <br> 5. Upload all pictures on WeChat quickly  <br> 6. Make an organisation board    
 
 ### Process, Methods & Tools
 
