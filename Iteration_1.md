@@ -13,6 +13,17 @@
  
   The goal of the first design iteration was to create and document the creation of a prototype focus group system. This website system would compose of a website for our team named TECHPOT. This website will be composed of these programming languages which is included HTML/Css/Css3/python/Javascript, and it can apply to various PC and mobile clients. Our website is called Orange, and our website slogan is 'The road to nutrition and health'. The website aims to provide users with good health advice and help them develop a good health eating habit. A summary of the iteration goals is provided below: 
 
+| Goal | Description | 
+| -- | -- | 
+| Interact with website interface  | Design an interface with high quality usability and accessibility.  | 
+| Develop a database for storing site information  | user account details and food details | 
+| Create a Database of all foods  | create a structure for food information to be added later, and pull information from online into the app database | 
+| Profile page  | allow users to edit their personal information | 
+| About, contact and professional pages | small pages with information about the company, its contact information and placeholder contact information for health professionals | 
+| Scanning food image  | implement ImageNet machine learning model to detect different food  | 
+| Manual control of adding food  | implement interface as a fallback to the scanning feature  | 
+| Devise the Orange Brand  | colour scheme, logo, design for website and app	 | 
+| Create a business plan | business plan to articulate business objectives and converge ideas together  | 
 
 
  **To document our design process including:**
