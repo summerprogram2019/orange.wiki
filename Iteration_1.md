@@ -16,14 +16,14 @@
 | Goal | Description | 
 | -- | -- | 
 | Interact with website interface  | Design an interface with high quality usability and accessibility.  | 
-| Develop a database for storing site information  | user account details and food details | 
-| Create a Database of all foods  | create a structure for food information to be added later, and pull information from online into the app database | 
-| Profile page  | allow users to edit their personal information | 
-| About, contact and professional pages | small pages with information about the company, its contact information and placeholder contact information for health professionals | 
-| Scanning food image  | implement ImageNet machine learning model to detect different food  | 
-| Manual control of adding food  | implement interface as a fallback to the scanning feature  | 
-| Devise the Orange Brand  | colour scheme, logo, design for website and app	 | 
-| Create a business plan | business plan to articulate business objectives and converge ideas together  | 
+| Develop a database for storing data| Create a system which manages user account details and food details | 
+| Create a database of all foods  | Create a structure for food information to be added, and pull information from online into the app database | 
+| Create the user Profile page  | Allow users to edit their personal information | 
+| Create the About, Contact and Professional pages | small pages with information about the company, its contact information and placeholder contact information for health professionals | 
+| Develop the food scanning feature  | Implement ImageNet machine learning model to detect different food  | 
+| Develop the manual control of adding food  | Implement an interface as a fallback to the scanning feature  | 
+| Design the Orange Brand  | Design the colour scheme, logo, and user interface for the website and app	 | 
+| Create a business plan | Develop a business plan to articulate business objectives and converge business ideas together  | 
 
 
  **To document our design process including:**
