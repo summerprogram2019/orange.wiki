@@ -97,7 +97,8 @@ By the Tuesday of the second week(19/07/02), the team named TECHTOP have basical
 
 |  Date  |  Problem |  Keep |  Try |  
 | -- | -- | -- | -- |
-|  19/07/02  | 1. Language Barrier  <br> 2. Lack of time structure  <br> 4. Not doing things in parallel |  1. Mutual respect <br> 2. Delegation  <br> 3. Constant discussion  <br> 4. Equal say on team decisions  <br> 5. Allocating people based on strengths  | 1. Talk more, clear more  <br> 2. Ensure everyone is regularly checking GITHub.  <br> 4. Plan the time  <br> 5. Upload all pictures on WeChat quickly  <br> 6. Make an organisation board    
+|  02/07/2019  | 1. Language Barrier  <br> 2. Lack of time structure  <br> 4. Not doing things in parallel |  1. Mutual respect <br> 2. Delegation  <br> 3. Constant discussion  <br> 4. Equal say on team decisions  <br> 5. Allocating people based on strengths  | 1. Talk more, clear more  <br> 2. Ensure everyone is regularly checking GITHub.  <br> 4. Plan the time  <br> 5. Upload all pictures on WeChat quickly  <br> 6. Make an organisation board |    
+| 05/07/2019 | 1. Hard to understand each other because of different levels of skill <br> 2. Not understanding the connection between Django, Vue and HTML.  <br> 3. Running out of tasks for everyone | 1. Make an organisation board  <br> 2. Training; knowledgeable members can suggest useful resources | 1. Have one or two members in charge of communicating between the front-end and back-end.  <br> 2. If you do not have something to do, talk to the group.  <br> 3. Focus on core functionality from now on and add extra later.  <br> 4. Look at online examples of Vue and Django.|
 
 ### Process, Methods & Tools
 
