@@ -40,14 +40,14 @@ Peter is a Professor in Philosophy living in China as an expatriate with no Chin
 
 ### Main Use-case Diagram[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Soft-Requirements-Specification#main-use-case-diagram)]
 
-Main Use-Case Diagram 
-•	Create account 
-•	Edit profile 
-•	Scan food item
-•	Manually input food item to daily intake
-•	View food history 
-•	View daily progress for each individual nutrient 
-•	Access contact details for professional 
+Main Use-Case Diagram <br>
+•	Create account <br>
+•	Edit profile <br>
+•	Scan food item <br>
+•	Manually input food item to daily intake <br>
+•	View food history <br>
+•	View daily progress for each individual nutrient <br>
+•	Access contact details for professional <br>
 
 ##Authorized User 
 
