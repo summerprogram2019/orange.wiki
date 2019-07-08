@@ -55,7 +55,7 @@ an overview of our design, including system flow charts and paper prototypes.
 | Date | Issue |  
 | -- | -- |
 | 02/07/2019 | The language barrier between the DNUI students and the foreign students makes organization and team communication more difficult. <br> <br> Organising tasks so that all team members can be actively engaging in the project is difficult to achieve.| 
-| 05/07/2019 | -- | 
+| 05/07/2019 | The different backgrounds and varying skill level in programming makes it harder to communicate ideas between team members. <br> <br> We are more pressured for time because of the amount of tasks we have left to complete. | 
 | 12/07/2019 | -- | 
 
 #### Total Estimation[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#32-total-estimation)]
@@ -71,9 +71,19 @@ It is estimated that all the tasks for Iteration_1 of the Orange website will be
 | Decide on an API for Nutritional Information  | 2 | 0.5 | 
 | Create a Wire-Frame Design for the website interface  | 3 | 2.5 | 
 | Begin initial documentation of Iteration_1 | 1 | 2 | 
+| Implement API for Nutritional Information  | 2 | 1 | 
+| Move existing documentation to GitHub | 2 | 1 | 
+| Implement the log in page  | 1 | 1 | 
+| Make a digital user interface design for desktop | 3 | 7 | 
+| Implement the database in Django | 2 | 4 | 
+| Make a digital user interface for mobile devices | 2 | 3 | 
+| Begin initial documentation of the Soft Requirements Specification  | 2 | 2 | 
 | -- | -- | -- | 
 | -- | -- | -- | 
 | -- | -- | -- | 
+| -- | -- | -- | 
+| -- | -- | -- | 
+
 
 #### Screen shots
 
