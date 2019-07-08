@@ -10,9 +10,19 @@
 ## Introduction  
 [TO DO: Please provide a brief introduction to your project and a brief overview of what the reader will find in this section.]  
 ### Goal [[ref](https://impact.zewo.ch/en/impact/step1_define_objectives/project_goal)][[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#21-goal)]
-[A project goal describes the projects impact: the long-term effects that should (also) be triggered. The words “The project will contribute to…” are often used here. This reveals that the intended results at this higher level are in the main not concrete, nor can they be exclusively attributed to this project. The project goal provides the link between the project and its direct effects (project objective), and the overarching goals both within and outside the organisation.]
+
+With the improvement of people's living standards, life is more and more convenient, many people's diet irregular, as well as health awareness is not in place, resulting in people's physical condition slower than before. To address this problem, our Orange App is dedicated to solving the problem of people eating with unreasonable meals and poor health awareness, providing users with the most appropriate diet. The first is the use of the relevant issues statistics, you can through the response to the question to understand the user's general physical condition, so as to understand the user's own lack of nutrients, and secondly through our food scanning function can get the nutrients in the food, convenient for users to get useful programs. 
+
 ### Scope[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#22-scope)]
-[The features and functions that characterize a product, service, or result.]
+
+There are three main functions that make up the Orange service range: Track food and take (TFT); Scanning Ingredients (SI); Share daily life (SDI);
+
+**TFT** is based on the user's problem results to determine what elements are lacking in the user's body, here has a strong food nutrition database, including meat, staple food, soy and products, nuts, fats, condiments and other kinds of food data, so that you can eat clear, each food calories, protein accurate grasp. Customize your health model for you to track your multi-dimensional data such as weight, body fat, circumference, and continuously optimize your health and effective solutions/ 
+
+**SI** is the experience of some want to eat food in life but also worry about bringing excess calories, or bring some harmful elements to health, users can use our product scanning function to see the elements of the scanned food composition, and will be based on the user's human needs to automoatically make choices whether or not.
+
+**SDI** -
+
 ### Glossary[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#23-glossary)]
 ### Overview
 
