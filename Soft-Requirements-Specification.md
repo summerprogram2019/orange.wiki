@@ -19,19 +19,22 @@
 ## Use cases
 ### Actor & Stakeholer Table[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#31-actor-and-stakeholder-table)]
 
-
+| Actor | Description |
+| -- | -- |
+| Unauthorized user | A user who has not created an account with their personalized details or a user who is not logged in|
+| Authorized user | A user who has a valid account with their personal information and who is logged in  |
 
 ## User Stories[[ex1](https://github.com/SummerProgram2018/AdvenShare/wiki#43-user-scenario)]
 
-User Stories 
+##User Stories 
 
 Personas are fictional representations of our users helping us design with greater clarity and understanding. Creating personas for the most common user types aid deeper focus on outcomes we aim users to experience. Focusing on the persona’s wants and needs builds empathy. The app was designed and built with their 
 
-Veronica Natalie
+##Veronica Natalie
 
 Veronica is a 20-year-old university student, personal trainer and vlogger. She aims to keep fit, stay healthy and lose weight while receiving help with her diabetic condition. The scenarios in which she would use Orange is to keeps an eye on vitamins and minerals and track her sugar intake. Her concerns are the security of data, and the accuracy of calculations and data. Her tasks which she performs on Orange are checking the weight graph, taking photos of her meals to input, setting daily intake plans, and checking recommendations. Her pain points are the slow process of entering data, tracking weight manually being troublesome, and balancing sugar levels.
 
-Peter Donald Parker 
+##Peter Donald Parker 
 
 Peter is a Professor in Philosophy living in China as an expatriate with no Chinese, age 42. Mid-life crisis and vegan. His work environment is at a Chinese University with limited food in the cafeteria. His scenario in which he would use Orange is to find and manage his vegan diet. His concerns over the use of Orange is the quality of suggestions for food. His tasks which he would perform on Orange is to check recommendations. His pain points is the difficulty level he experiences in tracking the minerals in his diet, especially as he also has difficulty in finding food to stick to his diet. 
 
@@ -46,7 +49,7 @@ Main Use-Case Diagram
 •	View daily progress for each individual nutrient 
 •	Access contact details for professional 
 
-Authorized User 
+##Authorized User 
 
 Authorized users are able to log in with a username and password, with an option that remembers the account.
 
@@ -60,7 +63,7 @@ Authorized users are able to access the website from a desktop computer or a mob
 
 Authorized users are able to access professional contacts details. Users are able to be provided correct contact information. Users are able to view relevant contacts in their selected language.
 	
-Unauthorized / General User 
+##Unauthorized / General User 
 
 Unauthorized users are able to create an account to utilize the features that Orange offers.
 
