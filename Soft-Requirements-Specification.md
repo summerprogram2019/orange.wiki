@@ -19,9 +19,54 @@
 ## Use cases
 ### Actor & Stakeholer Table[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#31-actor-and-stakeholder-table)]
 
+
+
 ## User Stories[[ex1](https://github.com/SummerProgram2018/AdvenShare/wiki#43-user-scenario)]
 
+User Stories 
+
+Personas are fictional representations of our users helping us design with greater clarity and understanding. Creating personas for the most common user types aid deeper focus on outcomes we aim users to experience. Focusing on the persona’s wants and needs builds empathy. The app was designed and built with their 
+
+Veronica Natalie
+
+Veronica is a 20-year-old university student, personal trainer and vlogger. She aims to keep fit, stay healthy and lose weight while receiving help with her diabetic condition. The scenarios in which she would use Orange is to keeps an eye on vitamins and minerals and track her sugar intake. Her concerns are the security of data, and the accuracy of calculations and data. Her tasks which she performs on Orange are checking the weight graph, taking photos of her meals to input, setting daily intake plans, and checking recommendations. Her pain points are the slow process of entering data, tracking weight manually being troublesome, and balancing sugar levels.
+
+Peter Donald Parker 
+
+Peter is a Professor in Philosophy living in China as an expatriate with no Chinese, age 42. Mid-life crisis and vegan. His work environment is at a Chinese University with limited food in the cafeteria. His scenario in which he would use Orange is to find and manage his vegan diet. His concerns over the use of Orange is the quality of suggestions for food. His tasks which he would perform on Orange is to check recommendations. His pain points is the difficulty level he experiences in tracking the minerals in his diet, especially as he also has difficulty in finding food to stick to his diet. 
+
 ### Main Use-case Diagram[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Soft-Requirements-Specification#main-use-case-diagram)]
+
+Main Use-Case Diagram 
+•	Create account 
+•	Edit profile 
+•	Scan food item
+•	Manually input food item to daily intake
+•	View food history 
+•	View daily progress for each individual nutrient 
+•	Access contact details for professional 
+
+Authorized User 
+
+Authorized users are able to log in with a username and password, with an option that remembers the account.
+
+Authorized users are able to update account information for a personalized experience. Users are able to input their personal information and settings. Users are able to alter their personal information over time.
+
+Authorized users are able to view the daily intake, food diary and weight graph. Users nutritional tracking is updated live as they add food and weight changes.
+
+Authorized users are able to update food information for the daily intake. Users are able to input their food by using the scanning feature. Users are able to input the food information manually.
+
+Authorized users are able to access the website from a desktop computer or a mobile device. The display will change to suit the device the user is accessing the webpages from. 
+
+Authorized users are able to access professional contacts details. Users are able to be provided correct contact information. Users are able to view relevant contacts in their selected language.
+	
+Unauthorized / General User 
+
+Unauthorized users are able to create an account to utilize the features that Orange offers.
+
+Unauthorized users are able to information about Orange and Techpot. Users are able to have access to Orange email, phone number, location, and working hours.
+
+Unauthorized users are able to select a language. Users are able to have the option to translate the text to Chinese.
 
 ### UC1 Name of usecase
 #### Brief Description
