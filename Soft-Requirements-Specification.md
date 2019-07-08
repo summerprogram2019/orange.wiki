@@ -98,6 +98,24 @@ Unauthorized users are able to select a language. Users are able to have the opt
 ## Other / Non-functional Requirements
 ### Environmental Requirements[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#51-environmental-requirements)]
 ### Hardware Requirements[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#52-hardware-requirements)]
+
+| Tool | Description | Used for |
+| -- | -- | -- |
+| GitHub | -- | -- |
+| Git | -- | -- |
+| Django | -- | -- |
+| Bootstrap | -- | -- |
+| Google Chrome  | Web browser  | Viewing and testing webpages  |
+| Adobe Photoshop CC | Photoshopping software  | Creating UI designs  |
+| Draw.io | Diagram designing webtool  | Creating system diagrams for documentation  |
+| Microsoft Word | Word-processing software | Drafting documentation  |
+
+| Tool | Description | Used for |
+| -- | -- | -- |
+| Mobile device | A mobile operating system / smartphone  | Accessing Orange from a mobile devices |
+| Laptop/Desktop | A personal computer  | -- |
+| Internet | -- | -- |
+
 #### Participant Client
 #### Company Client
 ### Additional Requirements[[ex1](https://github.com/SummerProgram2018/RevYou/wiki/Soft-Requirements-Specification#additional-requirements)]
