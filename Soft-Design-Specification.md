@@ -17,6 +17,8 @@
 
 Deployment diagram is a structure diagram which shows architecture of the system as deployment (distribution) of software artifacts to deployment targets.
 
+！{1}(https://github.com/summerprogram2019/orange/blob/master/docs/img/Deployment%20Diagram.png)
+
 ### Class Diagrams[[Details](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-class-diagram/?tdsourcetag=s_pctim_aiomsg)]
 
 In software engineering, a class diagram in the Unified Modeling Language (UML) is a type of static structure diagram that describes the structure of a system by showing the system's classes, their attributes, operations (or methods), and the relationships among objects.
