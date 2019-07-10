@@ -34,7 +34,7 @@ There are three main functions that make up the Orange service range: Track food
 | Unauthorized user | A user who has not created an account with their personalized details or a user who is not logged in|
 | Authorized user | A user who has a valid account with their personal information and who is logged in  |
 
-### Main Use-case[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Soft-Requirements-Specification#main-use-case-diagram)]
+### Main Use-Case[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Soft-Requirements-Specification#main-use-case-diagram)]
 
 **Main Use-Cases** <br>
 •	Create account <br>
