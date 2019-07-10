@@ -112,9 +112,32 @@ Unauthorized users are able to select a language. Users are able to have the opt
 
 ### Desktop Mock Ups
 
-![Mock Up About](https://github.com/summerprogram2019/orange/blob/master/mockups/._mockup-About.png)
-![Mock Up Add Food (popup)](https://github.com/summerprogram2019/orange/blob/master/mockups/._mockup-Add-Food-(popup).png)
+![Mock Up About](https://github.com/summerprogram2019/orange/blob/master/mockups/mockup-About.png)
+![Mock Up Add Food (popup)](https://github.com/summerprogram2019/orange/blob/master/mockups/mockup-Add-Food-(popup).png)
+![Mock Up Add Food](https://github.com/summerprogram2019/orange/blob/master/mockups/mockup-Add-Food.png)
+![Mock Up Contact](https://github.com/summerprogram2019/orange/blob/master/mockups/mockup-Contact.png)
+![Mock Up Dashboard](https://github.com/summerprogram2019/orange/blob/master/mockups/mockup-Dashboard.png)
+![Mock Up Food Diary](https://github.com/summerprogram2019/orange/blob/master/mockups/mockup-Food-Diary.png)
+![Mock Up Login](https://github.com/summerprogram2019/orange/blob/master/mockups/mockup-Profile.png)
+![Mock Up Profile](https://github.com/summerprogram2019/orange/blob/master/mockups/mockup-Profile.png)
+![Mock Up Sign Up](https://github.com/summerprogram2019/orange/blob/master/mockups/mockup-Sign-up.png)
+![Mock Up Start Page](https://github.com/summerprogram2019/orange/blob/master/mockups/mockup-Start-Page.png)
+![Mock Up Talk To A Pro](https://github.com/summerprogram2019/orange/blob/master/mockups/mockup-Talk-to-a-Pro.png)
 
 ### Mobile Mock Ups
 
 ![Mobile About](https://github.com/summerprogram2019/orange/blob/master/mockups/mobile-About.png)
+![Mobile Add Foods (popup)](https://github.com/summerprogram2019/orange/blob/master/mockups/mobile-Add-Foods-(popup).png)
+![Mobile Add Foods](https://github.com/summerprogram2019/orange/blob/master/mockups/mobile-Add-Foods.png)
+![Mobile Contact](https://github.com/summerprogram2019/orange/blob/master/mockups/mobile-Contact.png)
+![Mobile Dashboard](https://github.com/summerprogram2019/orange/blob/master/mockups/mobile-Dashboard.png)
+![Mobile Food Diary](https://github.com/summerprogram2019/orange/blob/master/mockups/mobile-Food-Diary.png)
+![Mobile Log In](https://github.com/summerprogram2019/orange/blob/master/mockups/mobile-Log-in.png)
+![Mobile Profile](https://github.com/summerprogram2019/orange/blob/master/mockups/mobile-Profile.png)
+![Mobile Sign Up](https://github.com/summerprogram2019/orange/blob/master/mockups/mobile-Sign-up.png)
+![Mobile Start Page](https://github.com/summerprogram2019/orange/blob/master/mockups/mobile-Start-Page.png)
+![Mobile Talk To A Pro](https://github.com/summerprogram2019/orange/blob/master/mockups/mobile-Talk-to-a-Pro.png)
+
+
+
+
