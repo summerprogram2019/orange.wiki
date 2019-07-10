@@ -75,7 +75,7 @@ Authorized users are able to access the website from a desktop computer or a mob
 
 Authorized users are able to access professional contacts details. Users are able to be provided correct contact information. Users are able to view relevant contacts in their selected language.
 	
-**Unauthorized / General User**
+**Unauthorized User**
 
 Unauthorized users are able to create an account to utilize the features that Orange offers.
 
