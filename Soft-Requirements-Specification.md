@@ -31,8 +31,8 @@ There are three main functions that make up the Orange service range: Track food
 
 | Actor | Description |
 | -- | -- |
-| Unauthorized user | A user who has not created an account with their personalized details or a user who is not logged in|
-| Authorized user | A user who has a valid account with their personal information and who is logged in  |
+| Unauthorized User | A user who has not created an account with their personalized details or a user who is not logged in|
+| Authorized User | A user who has a valid account with their personal information and who is logged in  |
 
 ### Main Use-Case[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Soft-Requirements-Specification#main-use-case-diagram)]
 
@@ -51,10 +51,12 @@ There are three main functions that make up the Orange service range: Track food
 
 Personas are fictional representations of our users helping us design with greater clarity and understanding. Creating personas for the most common user types aid deeper focus on outcomes we aim users to experience. Focusing on the persona’s wants and needs builds empathy. The app was designed and built with their 
 
+**User Case: 1**
 **Veronica Natalie**
 
 Veronica is a 20-year-old university student, personal trainer and vlogger. She aims to keep fit, stay healthy and lose weight while receiving help with her diabetic condition. The scenarios in which she would use Orange is to keeps an eye on vitamins and minerals and track her sugar intake. Her concerns are the security of data, and the accuracy of calculations and data. Her tasks which she performs on Orange are checking the weight graph, taking photos of her meals to input, setting daily intake plans, and checking recommendations. Her pain points are the slow process of entering data, tracking weight manually being troublesome, and balancing sugar levels.
 
+**User Case: 2**
 **Peter Donald Parker**
 
 Peter is a Professor in Philosophy living in China as an expatriate with no Chinese, age 42. Mid-life crisis and vegan. His work environment is at a Chinese University with limited food in the cafeteria. His scenario in which he would use Orange is to find and manage his vegan diet. His concerns over the use of Orange is the quality of suggestions for food. His tasks which he would perform on Orange is to check recommendations. His pain points is the difficulty level he experiences in tracking the minerals in his diet, especially as he also has difficulty in finding food to stick to his diet. 
