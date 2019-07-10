@@ -48,16 +48,4 @@ PERSON (Username, FamilyName, GivenName, Address, Phone, Sex, Password, Picture,
 5.Homepage![Homepage](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_Homepage.jpg)<br>
 6.Login![Login](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_Login.jpg)<br>
 7.My profile![My profile!](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_MyProfile.jpg)<br>
-8.Sign up![Sign up](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_SignUp.jpg)<br>
-## Related Tools
-
-### Modeling Tools
-
-- [Astah](http://astah.net/tutorial)
-- [StarUML](http://staruml.io)
-
-### Prototyping Tools
-
-- [Axure](https://www.axure.com)
-
- 
+8.Sign up![Sign up](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_SignUp.jpg)<br> 
