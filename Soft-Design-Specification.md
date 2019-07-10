@@ -31,13 +31,13 @@ In software engineering, a class diagram in the Unified Modeling Language (UML) 
 
 ### Persistence
 
-1. Entity Relationship Model
-! [Entity Relationship Model] (https://github.com/summerprogram2019/orange/blob/master/docs/img/erm.jpg) 
+#### Entity Relationship Model
 
-2. Relational Mapping
-! [Relational Mapping] (
+![Entity Relationship Model](https://github.com/summerprogram2019/orange/blob/master/docs/img/erm.jpg) 
 
-### Initial Test Plan (optional)
+#### Relational Mapping
+
+PERSON (Username, FamilyName, GivenName, Address, Phone, Sex, Password, Picture, ProfileID) <br> PROFILE (ProfileID, Height, Weight, NutritionID) <br> FOOD (ID, Name, QRCode, NutritionID) <br> NUTRITION (ID, Calcium, Calories, Fat, SatFat, TransFat, Cholesterol, Sodium, Sugar, Carbs, Fibre, Protein, VitA, VitC, VitE, VitB12, VitB6, Niacin, Thiamin, Phosphorus, Zinc, Magnesium, Folate, Riboflavin) <br> ATEFOOD (ID, Username, Timestamp)
 
 ### Wireframes[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#6-user-interface-prototype)]
 
