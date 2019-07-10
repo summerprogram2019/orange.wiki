@@ -31,7 +31,11 @@ In software engineering, a class diagram in the Unified Modeling Language (UML) 
 
 ### Persistence
 
-#### Security
+1. Entity Relationship Model
+! [Entity Relationship Model] (https://github.com/summerprogram2019/orange/blob/master/docs/img/erm.jpg) 
+
+2. Relational Mapping
+! [Relational Mapping] (
 
 ### Initial Test Plan (optional)
 
