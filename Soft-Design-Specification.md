@@ -27,6 +27,8 @@ In software engineering, a class diagram in the Unified Modeling Language (UML) 
 
 ### Behaviour : Sequence and/or State Diagrams
 
+1.Sequence![Sequence](https://github.com/summerprogram2019/orange/blob/master/nancy/UML/addfood.png)
+
 ### Persistence
 
 #### Security
