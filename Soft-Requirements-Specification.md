@@ -81,20 +81,6 @@ Unauthorized users are able to information about Orange and Techpot. Users are a
 
 Unauthorized users are able to select a language. Users are able to have the option to translate the text to Chinese.
 
-### UC1 Name of usecase
-#### Brief Description
-#### Actor Brief Descriptions
-#### Preconditions
-#### Basic Flow of Events
-#### Alternative Flows
-#### Post-conditions
-#### Special Requirements
-
-### UC2 Name of usecase
-### UC........
-................
-
-
 ## Other / Non-functional Requirements
 ### Environmental Requirements[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#51-environmental-requirements)]
 ### Hardware Requirements[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#52-hardware-requirements)]
@@ -117,8 +103,18 @@ Unauthorized users are able to select a language. Users are able to have the opt
 | Internet | -- | -- |
 
 #### Participant Client
+
 #### Company Client
+
 ### Additional Requirements[[ex1](https://github.com/SummerProgram2018/RevYou/wiki/Soft-Requirements-Specification#additional-requirements)]
+
 ## User Interface Prototype[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Soft-Design-Specification#wireframes)][[ex2](https://github.com/SummerProgram2018/AdvenShare/wiki#336-wire-frames)]
 
-## Requirements Table (optional)
+### Desktop Mock Ups
+
+![Mock Up About](https://github.com/summerprogram2019/orange/blob/master/mockups/._mockup-About.png)
+![Mock Up Add Food (popup)](https://github.com/summerprogram2019/orange/blob/master/mockups/._mockup-Add-Food-(popup).png)
+
+### Mobile Mock Ups
+
+![Mobile About](https://github.com/summerprogram2019/orange/blob/master/mockups/mobile-About.png)
