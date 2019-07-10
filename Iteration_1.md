@@ -83,7 +83,7 @@ It is estimated that all the tasks for Iteration_1 of the Orange website will be
 | Implement food diary | 1 | 1 | 
 | Simplify food scanning database | 1.5 | 0.5 | 
 | Implement food scanning feature | 1 | 1.5 | 
-| Implement frontend UI | 4 | 1 | 
+| Implement frontend UI | 4 | 16 | 
 | Begin documenting frontend design specifications | 2 | 1 | 
 | Add average intakes to code | 1 | 1 | 
 | Create host server | 0.5 | 0.5 | 
