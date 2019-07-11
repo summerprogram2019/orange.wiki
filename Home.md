@@ -1,4 +1,4 @@
-# Home
+![Orange Logo](https://github.com/summerprogram2019/orange/blob/master/img/logowhite.png)
 
 ## Introduction
 
