@@ -9,11 +9,11 @@
 
 ## Introduction  
 [TO DO: Please provide a brief introduction to your project and a brief overview of what the reader will find in this section.]  
-### Goal [[ref](https://impact.zewo.ch/en/impact/step1_define_objectives/project_goal)][[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#21-goal)]
+### Goal 
 
 With the increase in concern for unhealthy eating, consumers are struggling to improve the quality of their diets. It is difficult for consumers to know what they need to eat and to motivate themselves enough to make a consistent change to their culinary lifestyle. To address this issue, Orange is dedicated to improving nutritional awareness and management, providing users with the information they need to eat healthy. Orange aims to fulfil this goal by utilizing relevant research into healthy mineral, vitamin, sugar, fat and protein intakes, which can be calculated to provide each user with a personalised, daily health goal. Furthermore, Orange has a new, innovative food scanning feature, allowing users to easily manage diet tracking. This easy to use feature along with the detailed, personal food diary makes maintaining a nutritional and well balanced diet easier than ever before.
 
-### Scope[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#22-scope)]
+### Scope
 
 There are three main functions that make up the Orange service range: Track food and take (TFT); Scanning Ingredients (SI); Share daily life (SDI);
 
@@ -23,18 +23,19 @@ There are three main functions that make up the Orange service range: Track food
 
 **SDI** -
 
-### Glossary[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#23-glossary)]
+### Glossary
+
 ### Overview
 
 ## Use cases
-### Actor & Stakeholer Table[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#31-actor-and-stakeholder-table)]
+### Actor & Stakeholer Table
 
 | Actor | Description |
 | -- | -- |
 | Unauthorized User | A user who has not created an account with their personalized details or a user who is not logged in|
 | Authorized User | A user who has a valid account with their personal information and who is logged in  |
 
-### Main Use-Case[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Soft-Requirements-Specification#main-use-case-diagram)]
+### Main Use-Case
 
 **Main Use-Cases** <br>
 •	Create account <br>
@@ -45,9 +46,7 @@ There are three main functions that make up the Orange service range: Track food
 •	View daily progress for each individual nutrient <br>
 •	Access contact details for professional <br>
 
-## User Stories[[ex1](https://github.com/SummerProgram2018/AdvenShare/wiki#43-user-scenario)]
-
-**User Stories**
+## User Stories
 
 Personas are fictional representations of our users helping us design with greater clarity and understanding. Creating personas for the most common user types aid deeper focus on outcomes we aim users to experience. Focusing on the persona’s wants and needs builds empathy. The app was designed and built with their 
 
@@ -85,7 +84,7 @@ Unauthorized users are able to select a language. Users are able to have the opt
 
 ## Other / Non-functional Requirements
 ### Environmental Requirements[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#51-environmental-requirements)]
-### Hardware Requirements[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#52-hardware-requirements)]
+### Hardware Requirements
 
 | Tool | Description | Used for |
 | -- | -- | -- |
