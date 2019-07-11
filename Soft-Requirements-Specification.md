@@ -108,7 +108,7 @@ Unauthorized users are able to select a language. Users are able to have the opt
 
 ### Additional Requirements[[ex1](https://github.com/SummerProgram2018/RevYou/wiki/Soft-Requirements-Specification#additional-requirements)]
 
-## User Interface Prototype[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Soft-Design-Specification#wireframes)][[ex2](https://github.com/SummerProgram2018/AdvenShare/wiki#336-wire-frames)]
+## User Interface Prototype
 
 ### Desktop Mock Ups
 
