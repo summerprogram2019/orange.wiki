@@ -15,13 +15,16 @@ With the increase in concern for unhealthy eating, consumers are struggling to i
 
 ### Scope
 
-There are three main functions that make up the Orange service range: Track food and take (TFT); Scanning Ingredients (SI); Share daily life (SDI);
+There are three main functions that make up the Orange service range: Track Food Intake (TFI); Scanning Ingredients (SI); Contact Profesionals (CP);
 
-**TFT** is based on the user's problem results to determine what elements are lacking in the user's body, here has a strong food nutrition database, including meat, staple food, soy and products, nuts, fats, condiments and other kinds of food data, so that you can eat clear, each food calories, protein accurate grasp. Customize your health model for you to track your multi-dimensional data such as weight, body fat, circumference, and continuously optimize your health and effective solutions/ 
+**TFT** is based on the user's problem results to determine what elements are lacking in the user's body, here has a strong food nutrition database, including meat, staple food, soy and products, nuts, fats, condiments and other kinds of food data, so that you can eat clear, each food calories, protein accurate grasp. Customize your health model for you to track your multi-dimensional data such as weight, body fat, circumference, and continuously optimize your health and effective solutions. 
 
-**SI** is the experience of some want to eat food in life but also worry about bringing excess calories, or bring some harmful elements to health, users can use our product scanning function to see the elements of the scanned food composition, and will be based on the user's human needs to automoatically make choices whether or not.
+**SI** is the experience of some want to eat food in life but also worry about bringing excess calories, or bring some harmful elements to health, users can use our product scanning function to see the elements of the scanned food composition, and will be based on the user's human needs to automatically make choices whether or not.
 
-**SDI** -
+**CP** is the professional dietary experts can chat with users online in real-time, can better and more timely understanding of the user’s health situation, and then for the user’s current situation to make the most suitable health recommendations for users.
+
+For the initial stages of development, the scope of the product is defined as a custom site optimized for desktops/laptops and mobile devices. The site will include the above TFT and SI features. It will also include basic information about the Orange service as well as company information. 
+
 
 | In Scope | Out of scope | 
 | -- | -- | 
