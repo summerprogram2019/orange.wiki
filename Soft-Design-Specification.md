@@ -4,22 +4,26 @@
 
 ### Main Product Features & Capabilities
 
-## Related Documentation
-- [Risk Management](Project-inception#risk-management)
-- [[user manual]]
-- [[Soft-Design-Specification]]
-- [[SDS-Review-Summary]]
+The Orange website has a number of core features:
+* 1. Account registration and login
+* 2. Profile and account editing
+* 3. View users food intake history
+* 4. Add food to users intake
+* 5. View nutritional contents of food
+* 6. Track nutritional content of daily intake against recommended daily intakes or customised daily intakes
+* 7. Scan images of food to automatically add it to user intake
+* 8. View company details and access professional contacts for dietary help
 
 ## UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
  
-### Deployment Diagrams[[Details](https://www.uml-diagrams.org/deployment-diagrams-overview.html)]
+### Deployment Diagrams
 
 Deployment diagram is a structure diagram which shows architecture of the system as deployment (distribution) of software artifacts to deployment targets.
 
 ![Deployment Diagram](https://github.com/summerprogram2019/orange/blob/master/docs/img/Deployment%20Diagram.png)
 
-### Class Diagrams[[Details](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-class-diagram/?tdsourcetag=s_pctim_aiomsg)]
+### Class Diagrams
 
 In software engineering, a class diagram in the Unified Modeling Language (UML) is a type of static structure diagram that describes the structure of a system by showing the system's classes, their attributes, operations (or methods), and the relationships among objects.
 
@@ -39,7 +43,7 @@ In software engineering, a class diagram in the Unified Modeling Language (UML) 
 
 PERSON (Username, FamilyName, GivenName, Address, Phone, Sex, Password, Picture, ProfileID) <br> PROFILE (ProfileID, Height, Weight, NutritionID) <br> FOOD (ID, Name, QRCode, NutritionID) <br> NUTRITION (ID, Calcium, Calories, Fat, SatFat, TransFat, Cholesterol, Sodium, Sugar, Carbs, Fibre, Protein, VitA, VitC, VitE, VitB12, VitB6, Niacin, Thiamin, Phosphorus, Zinc, Magnesium, Folate, Riboflavin) <br> ATEFOOD (ID, Username, Timestamp)
 
-### Wireframes[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#6-user-interface-prototype)]
+### Wireframes
 
 1.About![About](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_About.jpg)<br>
 2.Addfood![AddFood](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_AddFood.jpg)<br>
