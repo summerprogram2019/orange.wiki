@@ -95,6 +95,7 @@ Unauthorized users are able to select a language. Users are able to have the opt
 | Adobe Photoshop CC | Photoshopping software  | Creating UI designs  |
 | Draw.io | Diagram designing webtool  | Creating system diagrams for documentation  |
 | Microsoft Word | Word-processing software | Drafting documentation  |
+| Adobe Illustrator CC | Vector Graphic Software | Designing TechPot logo |
 
 | Tool | Description | Used for |
 | -- | -- | -- |
