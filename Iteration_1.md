@@ -9,7 +9,7 @@
 * [Process, Methods & Tools](Process-Methods--Tools)
 * [Next Iteration Planning](#Next-Iteration-Planning)
 
-## Iteration Goals[[ex1](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Iteration-1#iteration-goals)]
+## Iteration Goals
  
   The goal of the first design iteration was to create and document the creation of a prototype focus group system. This website system would compose of a website for our team named TECHPOT. This website will be composed of these programming languages which is included HTML/Css/Css3/python/Javascript, and it can apply to various PC and mobile clients. Our website is called Orange, and our website slogan is 'The road to nutrition and health'. The website aims to provide users with good health advice and help them develop a good health eating habit. A summary of the iteration goals is provided below: 
 
@@ -28,7 +28,7 @@
 
  **To document our design process including:**
 
-## Team Roles[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#2-team-roles)]
+## Team Roles
 
 The roles of each of our team members;
 
@@ -50,7 +50,6 @@ an overview of our design, including system flow charts and paper prototypes.
 
    
 ## Task Management
-#### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
 
 | Date | Issue |  
 | -- | -- |
@@ -58,7 +57,7 @@ an overview of our design, including system flow charts and paper prototypes.
 | 05/07/2019 | The different backgrounds and varying skill level in programming makes it harder to communicate ideas between team members. <br> <br> We are more pressured for time because of the amount of tasks we have left to complete. | 
 | 12/07/2019 | -- | 
 
-#### Total Estimation[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#32-total-estimation)]
+#### Total Estimation
 
 It is estimated that all the tasks for Iteration_1 of the Orange website will be completed by 12/07/2019. The table below lists the individual tasks, their estimated hours for completion and their actual time for completion.
 
@@ -100,7 +99,7 @@ It is estimated that all the tasks for Iteration_1 of the Orange website will be
 ## Documentation
 Relevant docs. diagrams
 
-## Meeting Summaries[[ex1](https://github.com/SummerProgram2018/RevYou/wiki/Iteration_1#meeting-summaries)][[ex2](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#4-meeting-summaries)]
+## Meeting Summaries
 
 | Date | Notes | 
 | -- | -- | 
@@ -114,7 +113,7 @@ Relevant docs. diagrams
 | -- | -- | 
 | -- | -- |   
 
-## Retrospective[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Iteration-1#5-retrospective)]
+## Retrospective
 
 By the Tuesday of the second week(19/07/02), the team, TECHPOT completed the software requirements and development implementation goals and division of labor. Both positive and critical reflections on the progress were made and from this, a list of recommended actions to take for the next management cycle was produced.
 
