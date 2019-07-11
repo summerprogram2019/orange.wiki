@@ -13,12 +13,13 @@
 
 | Goal | Description | 
 | -- | -- | 
-| Interact with website interface  | Design an interface with high quality usability and accessibility.  | 
+| Interact with website interface  | Design an interface with high quality usability and accessibility  | 
 | Develop a database for storing data| Create a system which manages user account details and food details | 
 | Create a database of all foods  | Create a structure for food information to be added, and pull information from online into the app database | 
 | Create the user Profile page  | Allow users to edit their personal information | 
-| Create the About, Contact and Professional pages | small pages with information about the company, its contact information and placeholder contact information for health professionals | 
-| Develop the food scanning feature  | Implement ImageNet machine learning model to detect different food  | 
+| Create the About, Contact and Professional pages | Allow users to access information about the company, its contact information and placeholder contact information for health professionals | 
+| Develop the food scanning feature  | Implement ImageNet machine learning model to detect different food  |
+| Develop the nutritional tracking | Create progress bars that provide the user with a percentage of their daily intake for each nutritional element |
 | Develop the manual control of adding food  | Implement an interface as a fallback to the scanning feature  | 
 | Design the Orange Brand  | Design the colour scheme, logo, and user interface for the website and app	 | 
 | Create a business plan | Develop a business plan to articulate business objectives and converge business ideas together  | 
