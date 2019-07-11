@@ -118,7 +118,7 @@ Relevant docs. diagrams
 
 ## Retrospective
 
-By the Tuesday of the second week (19/07/02), the team, TECHPOT completed the software requirements and development implementation goals and division of labor. Both positive and critical reflections on the progress were made and from this, a list of recommended actions to take for the next management cycle was produced.
+By the Tuesday of the second week (19/07/02), the team, TechPot completed the software requirements and development implementation goals and division of labor. Both positive and critical reflections on the progress were made and from this, a list of recommended actions to take for the next management cycle was produced.
 
 |  Date  |  Problem |  Keep |  Try |  
 | -- | -- | -- | -- |
