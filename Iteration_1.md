@@ -87,8 +87,13 @@ It is estimated that all the tasks for Iteration_1 of the Orange website will be
 | Add nutrition tracking to dashboard | 2 | 1 | 
 | Connect frontend UI to Django | 2 | 20 | 
 | Implement updated food scanning database | 0.5 | 0.5 | 
+| Incorporate food API into database and scanning | 3 | 3 | 
+| Implement unit conversions | 1 | 1 | 
+| Add manual food search | 0.5 | 0.5 | 
 | -- | -- | -- | 
 | -- | -- | -- | 
+| -- | -- | -- | 
+
 
 
 
@@ -108,12 +113,12 @@ Relevant docs. diagrams
 | 08/07/2019 | -Neil & Gareth: Completed implementation of the database in Django <br> -Mathew: Completed the digital user interface for the mobile devices <br> -Gareth: Starting implementation on the manual controls for adding food <br> -Gareth: Implementation through display information  <br> -Hayah & Neil & Wesley: Continuing documentation  <br> -Mathew & Nancy: Continuing implementation of the frontend UI <br> -Hayah: Completed digitalizing wireframe designs  |  
 | 09/07/2019 | -Hayah: Completed initial documentation for the soft requirements specifications <br> -Gareth: Completed food info display, implemented control of adding food, and finished implementing the food diary <br> -Wesley: Completed simplifying the food scanning database <br> -Gareth: Completed the food scanning feature <br> -Matthew & Nancy: Completed the implementation of the frontend UI <br> -Wesley: Completed initial documentation of the soft design requirements <br> -Gareth & Wesley: Implementing average intakes <br> -Gareth: Adding nutritional tracking to dashboard <br> -Neil & Nancy & Wesley & Hayah: Continuing the documentation <br> -Matthew: Continuing to connect the frontend UI to Django |
 | 10/07/2019 | -Gareth & Wesley: Completed adding average intakes <br> -Gareth: Completed the set up for hosting the server <br> -Gareth: Completed adding nutrition tracking to dashboard <br> -Gareth: Completed implementing the updated food scanning database <br> -Gareth & Mathew: Completed connecting the frontend UI to Django <br> -Neil, Nancy, Hayah & Wesley: Continuing documentation <br> -Mathew: Fixing the website layout <br> -Gareth: incorporating the food API into database and scanning |
-| -- | -- | 
+| 11/07/2019 | -Gareth: Completed implementing the updated food scanning database <br> -Gareth: Completed the incorporation of the food API into the database and scanning <br> -Gareth: Completed implementation of unit conversions <br> -Gareth: Completed adding the manual food search <br> -Neil, Nancy, Hayah & Wesley: Continuing documentation <br> -Mathew: Continuing editing website layout <br> -Gareth: Adding an edit function to the profile page <br> -Team: Creating a demo presentation | 
 | -- | -- |   
 
 ## Retrospective
 
-By the Tuesday of the second week(19/07/02), the team, TECHPOT completed the software requirements and development implementation goals and division of labor. Both positive and critical reflections on the progress were made and from this, a list of recommended actions to take for the next management cycle was produced.
+By the Tuesday of the second week (19/07/02), the team, TECHPOT completed the software requirements and development implementation goals and division of labor. Both positive and critical reflections on the progress were made and from this, a list of recommended actions to take for the next management cycle was produced.
 
 |  Date  |  Problem |  Keep |  Try |  
 | -- | -- | -- | -- |
