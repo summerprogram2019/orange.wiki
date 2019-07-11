@@ -1,3 +1,38 @@
+# Home
+
+## Introduction
+
+Welcome to Orange. <br>
+<br>
+Orange is all about making healthy eating even easier. These days everyone can see how much sugar and fat they're eating, but what about all of the important vitamins and minerals that your body needs. Orange provides all users with the ability to track the important nutritional information that often gets overlooked. After tracking your food intake you can view your daily levels of every nutritional element ensuring that you can have a healthy balanced lifestyle. Orange makes tracking food even easier with the added food scanning feature. Using advanced machine learning algorithms you can take a picture of your food and it will instantly be added to your daily intakes. What makes Orange even more special is it gives users the ability to customise their daily intakes to suit their own special requirements. If your lifestyle or medical background requires any dietary changes, you can easily configure your profile allowing you to see your new nutritional goals. Orange has been designed so that no matter who you are, you can easily achieve a balanced nutrition.
+
+## Iteration_1
+
+[Iteration_1](https://github.com/summerprogram2019/orange/wiki/Iteration_1) documents the details of the first iteration of the Orange prototype.
+
+## Soft Design Specifications
+
+[Soft Design Specifications](https://github.com/summerprogram2019/orange/wiki/Soft-Design-Specification) documents the designs and diagrams used to build the first iteration of Orange.
+
+## Soft Requirements Specifications
+
+
+
+## Teamwork
+
+### Team
+
+[Team](https://github.com/summerprogram2019/orange/wiki/Team) documents the team members, their roles and core values.
+
+### Team Roles
+
+[Team Roles](https://github.com/summerprogram2019/orange/wiki/Team-Roles) documents detailed descriptions of each project team role.
+
+## Project Inception
+
+
+
+
 Welcome to the project-template wiki!
 For these two weeks, we need to translate the idea of your product to a product demo and a solution as well.  
 ##  1.Related docs.  
