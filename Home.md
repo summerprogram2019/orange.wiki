@@ -1,4 +1,4 @@
-![Orange Logo](https://github.com/summerprogram2019/orange/blob/master/img/logowhite.png)
+![Orange Logo](https://github.com/summerprogram2019/orange/blob/master/img/logo.png)
 
 ## Introduction
 
