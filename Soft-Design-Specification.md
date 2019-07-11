@@ -5,14 +5,14 @@
 ### Main Product Features & Capabilities
 
 The Orange website has a number of core features:
-* 1. Account registration and login
-* 2. Profile and account editing
-* 3. View users food intake history
-* 4. Add food to users intake
-* 5. View nutritional contents of food
-* 6. Track nutritional content of daily intake against recommended daily intakes or customised daily intakes
-* 7. Scan images of food to automatically add it to user intake
-* 8. View company details and access professional contacts for dietary help
+* Account registration and login
+* Profile and account editing
+* View users food intake history
+* Add food to users intake
+* View nutritional contents of food
+* Track nutritional content of daily intake against recommended daily intakes or customised daily intakes
+* Scan images of food to automatically add it to user intake
+* View company details and access professional contacts for dietary help
 
 ## UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
@@ -45,11 +45,11 @@ PERSON (Username, FamilyName, GivenName, Address, Phone, Sex, Password, Picture,
 
 ### Wireframes
 
-1.About![About](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_About.jpg)<br>
-2.Addfood![AddFood](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_AddFood.jpg)<br>
-3.Contact![Contact](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_Contact.jpg)<br>
-4.Dashboard![Dashboard](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_Dashboard.jpg)<br>
-5.Homepage![Homepage](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_Homepage.jpg)<br>
-6.Login![Login](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_Login.jpg)<br>
-7.My profile![My profile!](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_MyProfile.jpg)<br>
-8.Sign up![Sign up](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_SignUp.jpg)<br> 
+1.About![About](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_About.jpg)<br><br>
+2.Addfood![AddFood](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_AddFood.jpg)<br><br>
+3.Contact![Contact](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_Contact.jpg)<br><br>
+4.Dashboard![Dashboard](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_Dashboard.jpg)<br><br>
+5.Homepage![Homepage](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_Homepage.jpg)<br><br>
+6.Login![Login](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_Login.jpg)<br><br>
+7.My profile![My profile!](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_MyProfile.jpg)<br><br>
+8.Sign up![Sign up](https://github.com/summerprogram2019/orange/blob/master/docs/img/Wireframe_SignUp.jpg)<br><br> 
