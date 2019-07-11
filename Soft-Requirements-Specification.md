@@ -18,7 +18,7 @@ With the increase in concern for unhealthy eating, consumers are struggling to i
 
 There are three main functions that make up the Orange service range: Track Food Intake (TFI); Scanning Ingredients (SI); Contact Profesionals (CP);
 
-**TFT** is based on the user's problem results to determine what elements are lacking in the user's body, here has a strong food nutrition database, including meat, staple food, soy and products, nuts, fats, condiments and other kinds of food data, so that you can eat clear, each food calories, protein accurate grasp. Customize your health model for you to track your multi-dimensional data such as weight, body fat, circumference, and continuously optimize your health and effective solutions. 
+**TFI** is based on the user's problem results to determine what elements are lacking in the user's body, here has a strong food nutrition database, including meat, staple food, soy and products, nuts, fats, condiments and other kinds of food data, so that you can eat clear, each food calories, protein accurate grasp. Customize your health model for you to track your multi-dimensional data such as weight, body fat, circumference, and continuously optimize your health and effective solutions. 
 
 **SI** is the experience of some want to eat food in life but also worry about bringing excess calories, or bring some harmful elements to health, users can use our product scanning function to see the elements of the scanned food composition, and will be based on the user's human needs to automatically make choices whether or not.
 
@@ -30,14 +30,9 @@ For the initial stages of development, the scope of the product is defined as a 
 | In Scope | Out of scope | 
 | -- | -- | 
 | Allowing users to sign up and log in  | Developing the motivational goals notification system  | 
-| Enabling users to scan or manually add food | -- | 
+| Enabling users to scan or manually add food | Linking the website with restaurants so that users can scan menu items | 
 | Allowing users to track nutritional intakes  | Integrating the food planner for meal planning | 
 | Enabling users to view food nutritional content and relevant contacts | Providing food and restaurant recommendations for specific dietary requirements  | 
-
-
-### Glossary
-
-### Overview
 
 ## Use cases
 ### Actor & Stakeholder Table
@@ -83,7 +78,7 @@ Authorized users are able to update food information for the daily intake. Users
 
 Authorized users are able to access the website from a desktop computer or a mobile device. The display will change to suit the device the user is accessing the webpages from. 
 
-Authorized users are able to access professional contacts details. Users are able to be provided correct contact information. Users are able to view relevant contacts in their selected language.
+Authorized users are able to access professional contacts details. Users are able to be provided correct contact information.
 	
 **Unauthorized User**
 
@@ -91,35 +86,32 @@ Unauthorized users are able to create an account to utilize the features that Or
 
 Unauthorized users are able to information about Orange and TechPot. Users are able to have access to Orange email, phone number, location, and working hours.
 
-Unauthorized users are able to select a language. Users are able to have the option to translate the text to Chinese.
-
-## Other / Non-functional Requirements
-### Environmental Requirements[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#51-environmental-requirements)]
+## Non-functional Requirements
 ### Hardware and Software Requirements
 
 **Hardware and software requirements for developers:**
 
-| Tool | Description | Used for |
-| -- | -- | -- |
-| GitHub | -- | -- |
-| Git | -- | -- |
-| Django | -- | -- |
-| Bootstrap | -- | -- |
-| Google Chrome  | Web browser  | Viewing and testing webpages  |
-| Adobe Photoshop CC | Photoshopping software  | Creating UI designs  |
-| Draw.io | Diagram designing webtool  | Creating system diagrams for documentation  |
-| Microsoft Word | Word-processing software | Drafting documentation  |
-| Adobe Illustrator CC | Vector Graphic Software | Designing TechPot logo |
+| Type | Tool | Description | Used for |
+| -- | -- | -- | -- |
+| Hardware | Mobile Device | Any touch interface smart phone, preferably made within the last five years | Testing the website for mobile devices |
+| Hardware | Computer | A desktop computer that | Needed for programming, documentation and running the web server |
+| Hardware | Internet | Greater than 2mb/s internet connectivity | Required to use specific software, and to run the website |
+| Software | GitHub | Online project hub | Used to organise the project and track updates to the code made by different team members |
+| Software | Django | Backend framework | Used to simplify the backend programming of the website |
+| Software | Bootstrap | Frontend UI framework | Used to encode the frontend with responsive features |
+| Software | Google Chrome  | Web browser  | Viewing and testing webpages  |
+| Software | Adobe Photoshop CC | Photoshopping software  | Creating UI designs  |
+| Software | Draw.io | Diagram designing webtool  | Creating system diagrams for documentation  |
+| Software | Microsoft Word | Word-processing software | Drafting documentation  |
+| Software | Adobe Illustrator CC | Vector Graphic Software | Designing TechPot logo |
 
 **Hardware and software requirements for users:**
 
 | Type | Tool | Description | Used for |
 | -- | -- | -- | -- |
-| Hardware | Mobile device | A mobile operating system / smartphone  | -- | Accessing Orange from a mobile devices |
-| Hardware  | Laptop/Desktop | A personal computer  | -- |
-| Hardware  | Internet | -- | -- |
-| Software | Browser | -- | -- |
-| Software | Operating System | -- | -- |
+| Hardware  | Laptop, Desktop or Mobile Device | Any personal smart device capable of running an up to date web browser  | Accessing the Orange website |
+| Hardware  | Internet | Internet with a strong connection that can access the web server | Connecting to the web server |
+| Software | Browser | Any up to date web browsing software, like Google Chrome | For accessing the web address |
 
 ## User Interface Prototype
 
