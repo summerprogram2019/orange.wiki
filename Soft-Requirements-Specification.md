@@ -37,7 +37,6 @@ There are three main functions that make up the Orange service range: Track food
 
 ### Main Use-Case
 
-**Main Use-Cases** <br>
 •	Create account <br>
 •	Edit profile <br>
 •	Scan food item <br>
