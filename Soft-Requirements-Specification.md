@@ -83,9 +83,9 @@ Unauthorized users are able to select a language. Users are able to have the opt
 
 ## Other / Non-functional Requirements
 ### Environmental Requirements[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#51-environmental-requirements)]
-### Hardware Requirements
+### Hardware and Software Requirements
 
-**Requirements for developers:**
+**Hardware and software requirements for developers:**
 
 | Tool | Description | Used for |
 | -- | -- | -- |
@@ -99,7 +99,7 @@ Unauthorized users are able to select a language. Users are able to have the opt
 | Microsoft Word | Word-processing software | Drafting documentation  |
 | Adobe Illustrator CC | Vector Graphic Software | Designing TechPot logo |
 
-**Requirements for users:**
+**Hardware and software requirements for users:**
 
 | Type | Tool | Description | Used for |
 | -- | -- | -- | -- |
