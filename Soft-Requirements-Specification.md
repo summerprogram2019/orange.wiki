@@ -8,10 +8,11 @@
 [link](./se-proj03-srs-template.docx)
 
 ## Introduction  
-[TO DO: Please provide a brief introduction to your project and a brief overview of what the reader will find in this section.]  
+[TO DO: Please provide a brief introduction to your project and a brief overview of what the reader will find in this section.] 
+
 ### Goal 
 
-With the increase in concern for unhealthy eating, consumers are struggling to improve the quality of their diets. It is difficult for consumers to know what they need to eat and to motivate themselves enough to make a consistent change to their culinary lifestyle. To address this issue, Orange is dedicated to improving nutritional awareness and management, providing users with the information they need to eat healthy. Orange aims to fulfil this goal by utilizing relevant research into healthy mineral, vitamin, sugar, fat and protein intakes, which can be calculated to provide each user with a personalised, daily health goal. Furthermore, Orange has a new, innovative food scanning feature, allowing users to easily manage diet tracking. This easy to use feature along with the detailed, personal food diary makes maintaining a nutritional and well balanced diet easier than ever before.
+With the increase in concern for unhealthy eating, consumers are struggling to improve the quality of their diets. It is difficult for consumers to know what they need to eat and to motivate themselves enough to make a consistent change to their culinary lifestyle. To address this issue, Orange is dedicated to improving nutritional awareness and management, providing users with the information they need to eat healthy. Orange aims to fulfill this goal by utilizing relevant research into healthy mineral, vitamin, sugar, fat and protein intakes, which can be calculated to provide each user with a personalised, daily health goal. Furthermore, Orange has a new, innovative food scanning feature, allowing users to easily manage diet tracking. This easy to use feature along with the detailed, personal food diary makes maintaining a nutritional and well balanced diet easier than ever before.
 
 ### Scope
 
@@ -39,7 +40,7 @@ For the initial stages of development, the scope of the product is defined as a 
 ### Overview
 
 ## Use cases
-### Actor & Stakeholer Table
+### Actor & Stakeholder Table
 
 | Actor | Description |
 | -- | -- |
@@ -88,7 +89,7 @@ Authorized users are able to access professional contacts details. Users are abl
 
 Unauthorized users are able to create an account to utilize the features that Orange offers.
 
-Unauthorized users are able to information about Orange and Techpot. Users are able to have access to Orange email, phone number, location, and working hours.
+Unauthorized users are able to information about Orange and TechPot. Users are able to have access to Orange email, phone number, location, and working hours.
 
 Unauthorized users are able to select a language. Users are able to have the option to translate the text to Chinese.
 
@@ -120,12 +121,6 @@ Unauthorized users are able to select a language. Users are able to have the opt
 | Software | Browser | -- | -- |
 | Software | Operating System | -- | -- |
 
-#### Participant Client
-
-#### Company Client
-
-### Additional Requirements[[ex1](https://github.com/SummerProgram2018/RevYou/wiki/Soft-Requirements-Specification#additional-requirements)]
-
 ## User Interface Prototype
 
 ### Desktop Mock Ups
@@ -155,7 +150,3 @@ Unauthorized users are able to select a language. Users are able to have the opt
 ![Mobile Sign Up](https://github.com/summerprogram2019/orange/blob/master/mockups/mobile-Sign-up.png)
 ![Mobile Start Page](https://github.com/summerprogram2019/orange/blob/master/mockups/mobile-Start-Page.png)
 ![Mobile Talk To A Pro](https://github.com/summerprogram2019/orange/blob/master/mockups/mobile-Talk-to-a-Pro.png)
-
-
-
-
