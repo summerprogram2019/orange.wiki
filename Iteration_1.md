@@ -24,9 +24,6 @@
 | Design the Orange Brand  | Design the colour scheme, logo, and user interface for the website and app	 | 
 | Create a business plan | Develop a business plan to articulate business objectives and converge business ideas together  | 
 
-
- **To document our design process including:**
-
 ## Team Roles
 
 The roles of each of our team members;
@@ -40,12 +37,6 @@ The roles of each of our team members;
 | Neil   | Lead Database Engineer; Database, Backend | Develop a database for storing site information, including user details and food details. Track all tasks and ensure that they are completed to a high standard.  | 
 | Hayah | Lead Business Manager; Graphics and UX, Documentation and Project Management  | -- | 
 | Nancy | Lead Frontend Developer; Frontend, Documentation and Project Management  | Using programming language technology, complete the website page, giving users the most intuitive feeling. Keep track of the team’s progress daily, and update the technical documentation on GitHub.  | 
-
-To identify customer needs and forecast  industry trends
-
-Our initial project requirements, including the scope of the project use cases, user stories and functional and non-functional requirements;
-
-an overview of our design, including system flow charts and paper prototypes.
 
    
 ## Task Management
@@ -95,14 +86,6 @@ It is estimated that all the tasks for Iteration_1 of the Orange website will be
 | -- | -- | -- | 
 | -- | -- | -- | 
 
-
-
-
-#### Screen shots
-
-## Documentation
-Relevant docs. diagrams
-
 ## Meeting Summaries
 
 | Date | Notes | 
@@ -115,7 +98,7 @@ Relevant docs. diagrams
 | 09/07/2019 | -Hayah: Completed initial documentation for the soft requirements specifications <br> -Gareth: Completed food info display, implemented control of adding food, and finished implementing the food diary <br> -Wesley: Completed simplifying the food scanning database <br> -Gareth: Completed the food scanning feature <br> -Matthew & Nancy: Completed the implementation of the frontend UI <br> -Wesley: Completed initial documentation of the soft design requirements <br> -Gareth & Wesley: Implementing average intakes <br> -Gareth: Adding nutritional tracking to dashboard <br> -Neil & Nancy & Wesley & Hayah: Continuing the documentation <br> -Matthew: Continuing to connect the frontend UI to Django |
 | 10/07/2019 | -Gareth & Wesley: Completed adding average intakes <br> -Gareth: Completed the set up for hosting the server <br> -Gareth: Completed adding nutrition tracking to dashboard <br> -Gareth: Completed implementing the updated food scanning database <br> -Gareth & Mathew: Completed connecting the frontend UI to Django <br> -Neil, Nancy, Hayah & Wesley: Continuing documentation <br> -Mathew: Fixing the website layout <br> -Gareth: incorporating the food API into database and scanning |
 | 11/07/2019 | -Gareth: Completed implementing the updated food scanning database <br> -Gareth: Completed the incorporation of the food API into the database and scanning <br> -Gareth: Completed implementation of unit conversions <br> -Gareth: Completed adding the manual food search <br> -Neil, Nancy, Hayah & Wesley: Continuing documentation <br> -Mathew: Continuing editing website layout <br> -Gareth: Adding an edit function to the profile page <br> -Team: Creating a demo presentation | 
-| -- | -- |   
+| 12/07/2019 | -- |   
 
 ## Retrospective
 
@@ -125,3 +108,4 @@ By the Tuesday of the second week (19/07/02), the team, TechPot completed the so
 | -- | -- | -- | -- |
 |  02/07/2019  | 1. Language Barrier  <br> 2. Lack of time structure  <br> 4. Not doing things in parallel |  1. Mutual respect <br> 2. Delegation  <br> 3. Constant discussion  <br> 4. Equal say on team decisions  <br> 5. Allocating people based on strengths  | 1. Talk more, clear more  <br> 2. Ensure everyone is regularly checking GITHub.  <br> 4. Plan the time  <br> 5. Upload all pictures on WeChat quickly  <br> 6. Make an organisation board |    
 | 05/07/2019 | 1. Hard to understand each other because of different levels of skill <br> 2. Not understanding the connection between Django, Vue and HTML.  <br> 3. Running out of tasks for everyone | 1. Make an organisation board  <br> 2. Training; knowledgeable members can suggest useful resources | 1. Have one or two members in charge of communicating between the front-end and back-end.  <br> 2. If you do not have something to do, talk to the group.  <br> 3. Focus on core functionality from now on and add extra later.  <br> 4. Look at online examples of Vue and Django.|
+| 12/07/2019 | -- | -- |
