@@ -85,6 +85,8 @@ Unauthorized users are able to select a language. Users are able to have the opt
 ### Environmental Requirements[[ex1](https://github.com/SummerProgram2018/Travolla/wiki/Software-Requirements-Specification#51-environmental-requirements)]
 ### Hardware Requirements
 
+**Requirements for developers:**
+
 | Tool | Description | Used for |
 | -- | -- | -- |
 | GitHub | -- | -- |
@@ -97,11 +99,15 @@ Unauthorized users are able to select a language. Users are able to have the opt
 | Microsoft Word | Word-processing software | Drafting documentation  |
 | Adobe Illustrator CC | Vector Graphic Software | Designing TechPot logo |
 
-| Tool | Description | Used for |
-| -- | -- | -- |
-| Mobile device | A mobile operating system / smartphone  | Accessing Orange from a mobile devices |
-| Laptop/Desktop | A personal computer  | -- |
-| Internet | -- | -- |
+**Requirements for users:**
+
+| Type | Tool | Description | Used for |
+| -- | -- | -- | -- |
+| Hardware | Mobile device | A mobile operating system / smartphone  | -- | Accessing Orange from a mobile devices |
+| Hardware  | Laptop/Desktop | A personal computer  | -- |
+| Hardware  | Internet | -- | -- |
+| Software | Browser | -- | -- |
+| Software | Operating System | -- | -- |
 
 #### Participant Client
 
