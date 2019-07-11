@@ -23,6 +23,14 @@ There are three main functions that make up the Orange service range: Track food
 
 **SDI** -
 
+| In Scope | Out of scope | 
+| -- | -- | 
+| Allowing users to sign up and log in  | Developing the motivational goals notification system  | 
+| Enabling users to scan or manually add food | -- | 
+| Allowing users to track nutritional intakes  | Integrating the food planner for meal planning | 
+| Enabling users to view food nutritional content and relevant contacts | Providing food and restaurant recommendations for specific dietary requirements  | 
+
+
 ### Glossary
 
 ### Overview
