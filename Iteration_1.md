@@ -43,9 +43,9 @@ The roles of each of our team members;
 
 | Date | Issue |  
 | -- | -- |
-| 02/07/2019 | The language barrier between the DNUI students and the foreign students makes organization and team communication more difficult. <br> <br> Organising tasks so that all team members can be actively engaging in the project is difficult to achieve.| 
+| 02/07/2019 | The language barrier between the DNUI students and the foreign students makes organisation and team communication more difficult. <br> <br> Organising tasks so that all team members can be actively engaging in the project is difficult to achieve.| 
 | 05/07/2019 | The different backgrounds and varying skill level in programming makes it harder to communicate ideas between team members. <br> <br> We are more pressured for time because of the amount of tasks we have left to complete. | 
-| 12/07/2019 | -- | 
+| 12/07/2019 | Only two team members were coding. | 
 
 #### Total Estimation
 
@@ -82,9 +82,12 @@ It is estimated that all the tasks for Iteration_1 of the Orange website will be
 | Incorporate food API into database and scanning | 3 | 3 | 
 | Implement unit conversions | 1 | 1 | 
 | Add manual food search | 0.5 | 0.5 | 
-| -- | -- | -- | 
-| -- | -- | -- | 
-| -- | -- | -- | 
+| Create TechPot logo digitally | 0.5 | 1 | 
+| Add edit option to profile page | 2 | 1 | 
+| Fix website layout | 6 | 20 |
+| Documentation for project | 6 | 25 |
+| Create demo presentation | 6 | 5 |
+| **Total** | 67.5 | 128.5 |
 
 ## Meeting Summaries
 
@@ -98,7 +101,7 @@ It is estimated that all the tasks for Iteration_1 of the Orange website will be
 | 09/07/2019 | -Hayah: Completed initial documentation for the soft requirements specifications <br> -Gareth: Completed food info display, implemented control of adding food, and finished implementing the food diary <br> -Wesley: Completed simplifying the food scanning database <br> -Gareth: Completed the food scanning feature <br> -Matthew & Nancy: Completed the implementation of the frontend UI <br> -Wesley: Completed initial documentation of the soft design requirements <br> -Gareth & Wesley: Implementing average intakes <br> -Gareth: Adding nutritional tracking to dashboard <br> -Neil & Nancy & Wesley & Hayah: Continuing the documentation <br> -Matthew: Continuing to connect the frontend UI to Django |
 | 10/07/2019 | -Gareth & Wesley: Completed adding average intakes <br> -Gareth: Completed the set up for hosting the server <br> -Gareth: Completed adding nutrition tracking to dashboard <br> -Gareth: Completed implementing the updated food scanning database <br> -Gareth & Mathew: Completed connecting the frontend UI to Django <br> -Neil, Nancy, Hayah & Wesley: Continuing documentation <br> -Mathew: Fixing the website layout <br> -Gareth: incorporating the food API into database and scanning |
 | 11/07/2019 | -Gareth: Completed implementing the updated food scanning database <br> -Gareth: Completed the incorporation of the food API into the database and scanning <br> -Gareth: Completed implementation of unit conversions <br> -Gareth: Completed adding the manual food search <br> -Neil, Nancy, Hayah & Wesley: Continuing documentation <br> -Mathew: Continuing editing website layout <br> -Gareth: Adding an edit function to the profile page <br> -Team: Creating a demo presentation | 
-| 12/07/2019 | -- |   
+| 12/07/2019 | -Matthew: Completed making a digital TechPot logo <br> -Gareth: Completed adding edit option to profile page <br> -Matthew: Completed fixing website layout <br> -Nancy, Neil, Hayah & Wesley: Continuing the documentation <br> -Team: Continuing the demo presentation |   
 
 ## Retrospective
 
@@ -108,4 +111,4 @@ By the Tuesday of the second week (19/07/02), the team, TechPot completed the so
 | -- | -- | -- | -- |
 |  02/07/2019  | 1. Language Barrier  <br> 2. Lack of time structure  <br> 4. Not doing things in parallel |  1. Mutual respect <br> 2. Delegation  <br> 3. Constant discussion  <br> 4. Equal say on team decisions  <br> 5. Allocating people based on strengths  | 1. Talk more, clear more  <br> 2. Ensure everyone is regularly checking GITHub.  <br> 4. Plan the time  <br> 5. Upload all pictures on WeChat quickly  <br> 6. Make an organisation board |    
 | 05/07/2019 | 1. Hard to understand each other because of different levels of skill <br> 2. Not understanding the connection between Django, Vue and HTML.  <br> 3. Running out of tasks for everyone | 1. Make an organisation board  <br> 2. Training; knowledgeable members can suggest useful resources | 1. Have one or two members in charge of communicating between the front-end and back-end.  <br> 2. If you do not have something to do, talk to the group.  <br> 3. Focus on core functionality from now on and add extra later.  <br> 4. Look at online examples of Vue and Django.|
-| 12/07/2019 | -- | -- |
+| 12/07/2019 | 1. Only two people were able to code. | 1. Plan out time. <br> 2. Talk clearly to team members. <br> 3. If you don't have something to do, talk to the group. <br> 4. Focus on core functionality from now on and add extra on later. <br> 5. Ensure everyone is regularly checking GitHub. | 1. Better version control. |
