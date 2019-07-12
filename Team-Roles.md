@@ -10,6 +10,6 @@ The team was divided into team roles so that work could be done efficiently and 
 
 **Frontend** programmers are responsible for the HTML/CSS and Bootstrap programming to bring the Graphics and UX team's designs into reality. The Frontend team have a tedious job that requires focus and intelligence to efficiently form the frontend side of the project. This team must work with the backend team to help connect the two parts of the program together. <br><br>
 
-**Backend** <br><br>
+**Backend** programmers are responsible for the Django program that adds all of the functionality to the website. Implementing the database API and the machine learning code into the website all comes under this role. This role is fundamental as it is directly linked to the quality of the website. This team must also work with the frontend team to help bring together the two separate parts into one. <br><br>
 
-**Machine Learning** <br><br>
+**Machine Learning** team are tasked with researching, testing and optimising the machine learning code used to scan a food and recognise what it is. This feature is important in showing off the innovative thinking that goes into Orange, therefore this role requires creative thinking and extensive knowledge of programming. <br><br>
