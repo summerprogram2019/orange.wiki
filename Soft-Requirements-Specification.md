@@ -10,7 +10,7 @@ With the increase in concern for unhealthy eating, consumers are struggling to i
 
 There are three main functions that make up the Orange service range: Track Food Intake (TFI); Scanning Ingredients (SI); Contact Profesionals (CP);
 
-**TFI** is based on the users food diary results to determine what elements are lacking in the user's body. The nutritional intakes are displayed as measurements and percentages of the daily intake, in visual, horizontal bar display. Users can easily see and manage their daily intake requirements in their profile settings.
+**TFI** addresses the user's concern in determining what elements they lack in their diet. The nutritional intakes are displayed as measurements and percentages of the daily intake, in visual, horizontal bar display. Users can easily see and manage their daily intake requirements in their profile settings.
 
 **SI** is the innovative feature that Orange introduces to the mobile health market. Users can easily upload or take a picture of food to instantly add it to their food diary. This feature exists to make food tracking easier and less time consuming.
 
