@@ -35,7 +35,7 @@ The roles of each of our team members;
 | Mathew | Lead User Experience Designer; Database, Graphics and UX | Migrated the wireframe design to a detailed user interface mockup using Photoshop. Designed the database with Gareth, using relational database principles such as entity-relationship modelling and relational mapping. Ensured a consistent design language was used across the board in the product.  | 
 | Gareth  | Lead Programmer; Machine Learning, Backend | In charge of architecture choices for the backend, implementing API’s and other technologies.  | 
 | Neil   | Lead Database Engineer; Database, Backend | Develop a database for storing site information, including user details and food details. Track all tasks and ensure that they are completed to a high standard.  | 
-| Hayah | Lead Business Manager; Graphics and UX, Documentation and Project Management  | -- | 
+| Hayah | Lead Business Manager; Graphics and UX, Documentation and Project Management  | Design the layout of the front UI, and edit, write and organise the project documentation. | 
 | Nancy | Lead Frontend Developer; Frontend, Documentation and Project Management  | Using programming language technology, complete the website page, giving users the most intuitive feeling. Keep track of the team’s progress daily, and update the technical documentation on GitHub.  | 
 
    
