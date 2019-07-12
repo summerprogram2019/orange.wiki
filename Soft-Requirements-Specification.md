@@ -1,30 +1,22 @@
-# SRS - Software Requirements Specification
-
-###  Risk Status[[example1](https://github.com/SummerProgram2018/RevYou/wiki/Risk-Management)]
-
-###  [[SRS-Review-Summary]]
-
-## Optional: SRS External Document:
-[link](./se-proj03-srs-template.docx)
-
 ## Introduction  
-[TO DO: Please provide a brief introduction to your project and a brief overview of what the reader will find in this section.] 
+
+This documents details the user and developer requirements of the Orange website. This covers personal user needs and wants as well as hardware and software requirements for accessing the website. It also provides the goals and scope of the Orange website and provides useful information for developer requirements.
 
 ### Goal 
 
-With the increase in concern for unhealthy eating, consumers are struggling to improve the quality of their diets. It is difficult for consumers to know what they need to eat and to motivate themselves enough to make a consistent change to their culinary lifestyle. To address this issue, Orange is dedicated to improving nutritional awareness and management, providing users with the information they need to eat healthy. Orange aims to fulfill this goal by utilizing relevant research into healthy mineral, vitamin, sugar, fat and protein intakes, which can be calculated to provide each user with a personalised, daily health goal. Furthermore, Orange has a new, innovative food scanning feature, allowing users to easily manage diet tracking. This easy to use feature along with the detailed, personal food diary makes maintaining a nutritional and well balanced diet easier than ever before.
+With the increase in concern for unhealthy eating, consumers are struggling to improve the quality of their diets. It is difficult for consumers to know what they need to eat and to motivate themselves enough to make a consistent change to their culinary lifestyle. To address this issue, Orange is dedicated to improving nutritional awareness and management, providing users with the information they need to eat healthy. Orange aims to fulfil this goal by utilising relevant research into healthy mineral, vitamin, sugar, fat and protein intakes, which can be calculated to provide each user with a personalised, daily health goal. Furthermore, Orange has a new, innovative food scanning feature, allowing users to easily manage diet tracking. This easy to use feature along with the detailed, personal food diary makes maintaining a nutritional and well balanced diet easier than ever before.
 
 ### Scope
 
 There are three main functions that make up the Orange service range: Track Food Intake (TFI); Scanning Ingredients (SI); Contact Profesionals (CP);
 
-**TFI** is based on the user's problem results to determine what elements are lacking in the user's body, here has a strong food nutrition database, including meat, staple food, soy and products, nuts, fats, condiments and other kinds of food data, so that you can eat clear, each food calories, protein accurate grasp. Customize your health model for you to track your multi-dimensional data such as weight, body fat, circumference, and continuously optimize your health and effective solutions. 
+**TFI** is based on the users food diary results to determine what elements are lacking in the user's body. The nutritional intakes are displayed as measurements and percentages of the daily intake, in visual, horizontal bar display. Users can easily see and manage their daily intake requirements in their profile settings.
 
-**SI** is the experience of some want to eat food in life but also worry about bringing excess calories, or bring some harmful elements to health, users can use our product scanning function to see the elements of the scanned food composition, and will be based on the user's human needs to automatically make choices whether or not.
+**SI** is the innovative feature that Orange introduces to the mobile health market. Users can easily upload or take a picture of food to instantly add it to their food diary. This feature exists to make food tracking easier and less time consuming.
 
-**CP** is the professional dietary experts can chat with users online in real-time, can better and more timely understanding of the user’s health situation, and then for the user’s current situation to make the most suitable health recommendations for users.
+**CP** is an optional feature that gives users access to a range of professional in the food and diet industry. These professionals are advertised to the users so that any issues or questions can be quickly handled.
 
-For the initial stages of development, the scope of the product is defined as a custom site optimized for desktops/laptops and mobile devices. The site will include the above TFT and SI features. It will also include basic information about the Orange service as well as company information. 
+For the initial stages of development, the scope of the product is defined as an adaptive website optimised for desktops/laptops and mobile devices. The site will include the above TFI, SI and CP features. It will also include basic information about the Orange service as well as company information. 
 
 
 | In Scope | Out of scope | 
