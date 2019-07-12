@@ -16,7 +16,7 @@ Orange is all about making healthy eating even easier. These days everyone can s
 
 ## Soft Requirements Specifications
 
-
+[Soft Requirements Specifications](https://github.com/summerprogram2019/orange/wiki/Soft-Requirements-Specification) details the requirements of the website, detailing both user and developer perspectives.
 
 ## Teamwork
 
@@ -30,7 +30,7 @@ Orange is all about making healthy eating even easier. These days everyone can s
 
 ## Project Inception
 
-
+[Project Inception](https://github.com/summerprogram2019/orange/wiki/Project-inception) documents the planning, design phases and consideration for the production of the website prototype.
 
 ## User Manual
 
