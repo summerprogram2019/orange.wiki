@@ -32,7 +32,7 @@ Using class diagrams, we can better understand the programming requirements and 
 
 ### Behaviour : Sequence and/or State Diagrams
 
-    Sequence diagrams are used to more visually describe the relevant use cases and show the sequence of steps involved when a web site executes a request. For example, if a user wants to add food, they should first enter the page of adding food, click the food they want to add, send a request, and get the request in the background and other relevant interactions in the foreground, server, database and background.
+Sequence diagrams are used to more visually describe the relevant use cases and show the sequence of steps involved when a web site executes a request. For example, if a user wants to add food, they should first enter the page of adding food, click the food they want to add, send a request, and get the request in the background and other relevant interactions in the foreground, server, database and background.
 
 1.Sequence![Sequence](https://github.com/summerprogram2019/orange/blob/master/nancy/UML/addfood.png)
 
