@@ -15,7 +15,7 @@ The Orange website has a number of core features:
 * View company details and access professional contacts for dietary help
 
 ## UML Modeling
-(Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
+    Use uml StarUML software to draw a series of class diagrams or design drawings, and conduct software requirements analysis, so as to facilitate the sequential programming and effective teamwork.
  
 ### Deployment Diagrams
 
