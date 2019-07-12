@@ -84,7 +84,7 @@ For the initial demonstration of implementation the architecture will consist of
 <br>
 The big picture state architecture is fairly simple, as each state is entered upon button push, and there is no restriction between the entering and exiting of each state. A state diagram is shown below: <br><br>
 
-![State Diagram]()
+![State Diagram](https://github.com/summerprogram2019/orange/blob/master/docs/img/State%20Diagram.png)
 
 ### Testing Strategy
 
